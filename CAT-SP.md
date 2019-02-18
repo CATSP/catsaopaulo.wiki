@@ -10,7 +10,7 @@ Mindmeister: [https://www.mindmeister.com/users/channel/35574517](https://www.mi
 
 Twitch: [https://www.twitch.tv/catspemprego](https://www.twitch.tv/catspemprego)
 
-Articulate: [https://community.articulate.com/users/CATSPEmprego]
+Articulate: [https://community.articulate.com/users/CATSPEmprego](https://community.articulate.com/users/CATSPEmprego)
 
 Authorstream: [http://www.authorstream.com/CATSP/](http://www.authorstream.com/CATSP/)
 
@@ -44,8 +44,7 @@ Mimoa: [https://www.mimoa.eu/users/CATSP/Mi_Projects](https://www.mimoa.eu/users
 
 Mootools: [https://mootools.net/forge/profile/CAT_SP_](https://mootools.net/forge/profile/CAT_SP_)
 
-Akonter: [http://www.akonter.com/story/cat-sp-centro-de-apoio-ao-trabalhador-/](http://www.akonter.com/story/cat-sp-
-centro-de-apoio-ao-trabalhador-/)
+Akonter: [http://www.akonter.com/story/cat-sp-centro-de-apoio-ao-trabalhador](http://www.akonter.com/story/cat-sp-centro-de-apoio-ao-trabalhador)
 
 Sketchfab: [https://sketchfab.com/catsp](https://sketchfab.com/catsp)
 
@@ -71,18 +70,11 @@ Buzzprout: [http://www.buzzsprout.com/255437](http://www.buzzsprout.com/255437)
 
 8 Tracks: [https://8tracks.com/catsp](https://8tracks.com/catsp)
 
-Columbustelegram: [https://columbustelegram.com/users/profile/catsp/](https://columbustelegram.com/users/profile
-/catsp/)
+Columbustelegram: [https://columbustelegram.com/users/profile/catsp/](https://columbustelegram.com/users/profile/catsp/)
 
-Autodesk: [https://forums.autodesk.com/t5/user/viewprofilepage/user-id/7094488?relProf=1](https://forums.autodesk.com
-/t5/user/viewprofilepage/user-id/7094488?relProf=1)
+Autodesk: [https://forums.autodesk.com/t5/user/viewprofilepage/user-id/7094488?relProf=1](https://forums.autodesk.com/t5/user/viewprofilepage/user-id/7094488?relProf=1)
 
 Napavalleyregister: [https://napavalleyregister.com/users/profile/catsp/](https://napavalleyregister.com/users/profile/catsp/)
-
-Elhacker: [https://foro.elhacker.net/profiles/cat_sp-u592607.html;sa,summary](https://foro.elhacker.net/profiles
-/cat_sp-u592607.html;sa,summary) 
-
-Kisskissbankbank: [https://www.kisskissbankbank.com/en/users/catsp](https://www.kisskissbankbank.com/en/users/catsp)
 
 Kiva: [https://www.kiva.org/lender/catsp](https://www.kiva.org/lender/catsp)
 
@@ -104,13 +96,11 @@ Finehomebuilding: [https://www.finehomebuilding.com/profile/CATSP](https://www.f
 
 Eurostarsoftwaretesting: [https://huddle.eurostarsoftwaretesting.com/members/catsp/profile/](https://huddle.eurostarsoftwaretesting.com/members/catsp/profile/)
 
-Kidblog: [https://kidblog.org/class/catsp/posts/d0tjtm2t25fqlizsz8hfw0hhh](https://kidblog.org/class/catsp/posts
-/d0tjtm2t25fqlizsz8hfw0hhh)
+Kidblog: [https://kidblog.org/class/catsp/posts/d0tjtm2t25fqlizsz8hfw0hhh](https://kidblog.org/class/catsp/posts/d0tjtm2t25fqlizsz8hfw0hhh)
 
 Fanfiction: [https://www.fanfiction.net/~catsp](https://www.fanfiction.net/~catsp)
 
-Change: [https://www.change.org/p/pela-criacao-de-mais-unidades-de-cat-sp-centro-trabalhadores-de-sao-paulo](https:
-//www.change.org/p/pela-criacao-de-mais-unidades-de-cat-sp-centro-trabalhadores-de-sao-paulo)
+Change: [https://www.change.org/p/pela-criacao-de-mais-unidades-de-cat-sp-centro-trabalhadores-de-sao-paulo](https://www.change.org/p/pela-criacao-de-mais-unidades-de-cat-sp-centro-trabalhadores-de-sao-paulo)
 
 Biwenger: [https://foro.biwenger.com/miembros/cat-sp.19025/#info](https://foro.biwenger.com/miembros/cat-sp.19025/#info)
 
@@ -140,15 +130,13 @@ Eater: [https://www.eater.com/users/catsp](https://www.eater.com/users/catsp)
 
 Eventize: [https://catsaopaulo.eventize.com.br](https://catsaopaulo.eventize.com.br)
 
-Huduser: [https://forums.huduser.gov/member.php?action=profile&uid=148336](https://forums.huduser.gov
-/member.php?action=profile&uid=148336)
+Huduser: [https://forums.huduser.gov/member.php?action=profile&uid=148336](https://forums.huduser.gov/member.php?action=profile&uid=148336)
 
 Foroseguridad: [http://www.foroseguridad.net/member/CAT%20SP/](http://www.foroseguridad.net/member/CAT%20SP/)
 
 Doctissimo: [http://foro.doctissimo.com/es/perfil/cat-sp/](http://foro.doctissimo.com/es/perfil/cat-sp/)
 
-Canonistas: [https://www.canonistas.com/foros/member.php?u=198703](https://www.canonistas.com/foros
-/member.php?u=198703)
+Canonistas: [https://www.canonistas.com/foros/member.php?u=198703](https://www.canonistas.com/foros/member.php?u=198703)
 
 Speakerdeck: [https://speakerdeck.com/catsp](https://speakerdeck.com/catsp)
 
@@ -162,18 +150,15 @@ Edocr: [https://www.edocr.com/user/catspempregos](https://www.edocr.com/user/cat
 
 Docdroid: [https://www.docdroid.net/U8BxZu0/saopauloguiapdf.pdf](https://www.docdroid.net/U8BxZu0/saopauloguiapdf.pdf)
 
-PDF Archive: [https://www.pdf-archive.com/2019/02/15/saopauloguiapdf/saopauloguiapdf.pdf](https://www.pdf-archive.com
-/2019/02/15/saopauloguiapdf/saopauloguiapdf.pdf)
+PDF Archive: [https://www.canonistas.com/foros/member.php?u=198703](https://www.canonistas.com/foros/member.php?u=198703)
 
 Blogs: [https://saopauloguia.blogs.sapo.pt](https://saopauloguia.blogs.sapo.pt)
 
-Storychief: [https://cat-sp.storychief.io/central-de-apoio-ao-trabalhador](https://cat-sp.storychief.io/central-de-
-apoio-ao-trabalhador)
+Storychief: [https://www.canonistas.com/foros/member.php?u=198703](https://www.canonistas.com/foros/member.php?u=198703)
 
 Deviantart: [https://www.deviantart.com/catspempregos](https://www.deviantart.com/catspempregos)
 
-Kinja: [https://catsp.kinja.com/centro-de-apoio-ao-trabalhador 1832562766?rev=1549991922402](https://catsp.kinja.com
-/centro-de-apoio-ao-trabalhador 1832562766?rev=1549991922402)
+Kinja: [https://www.canonistas.com/foros/member.php?u=198703](https://www.canonistas.com/foros/member.php?u=198703)
 
 Emyspot: [http://catsp.emyspot.com/blog/](http://catsp.emyspot.com/blog/)
 
