@@ -10,7 +10,7 @@ Mindmeister: [https://www.mindmeister.com/users/channel/35574517](https://www.mi
 
 Twitch: [https://www.twitch.tv/catspemprego](https://www.twitch.tv/catspemprego)
 
-Articulate: [https://community.articulate.com/users/CATSPEmprego](https://community.articulate.com/users/CATSPEmprego)
+Articulate: [https://community.articulate.com/users/CATSPEmprego]
 
 Authorstream: [http://www.authorstream.com/CATSP/](http://www.authorstream.com/CATSP/)
 
